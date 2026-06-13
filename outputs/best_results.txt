@@ -1,0 +1,34 @@
+Best Configuration - Fashion MNIST Classification
+-------------------------------------------------
+
+Optimizer           : Adam
+Activation Function : ReLU
+Initialization      : He
+Learning Rate       : 0.001
+
+Epochs              : 25
+Batch Size          : 64
+
+Hidden Layers       : 3
+Neurons             : [512, 256, 128]
+
+Beta1               : 0.9
+Beta2               : 0.999
+Epsilon             : 1e-8
+
+
+Results
+-------------------------------------------------
+
+Final Training Accuracy   : 94.40%
+Final Validation Accuracy : 88.48%
+Final Test Accuracy       : 88.68%
+
+Observations
+-------------------------------------------------
+
+- ReLU activation with He initialization performed best.
+- Adam optimizer converged faster than SGD and Momentum.
+- Model showed slight overfitting (~6% train-validation gap).
+- Fully connected architecture achieved strong performance without using CNNs.
+
